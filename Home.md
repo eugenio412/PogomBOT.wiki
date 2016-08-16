@@ -9,3 +9,5 @@
 8. to be notified of a certain pokemon write to it `/set 1` changing the pokemon number as you want
 
 NOTE: if you stop the bot it will foget all the pokemon to scan, you should set it again
+
+# ISSUES AND PULL REQUESTS ARE WELCOME
