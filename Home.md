@@ -16,4 +16,5 @@ NOTE: if you stop the bot it will foget all the pokemon to scan, you should set 
 
 # ISSUES AND PULL REQUESTS ARE WELCOME
 
-commands are ar [commands](http://www.github.com/eugenio412/pogombot/wiki/commands)
+## Commands
+commands are art [commands](http://www.github.com/eugenio412/pogombot/wiki/commands)
