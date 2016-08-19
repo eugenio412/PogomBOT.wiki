@@ -15,3 +15,5 @@ or check the examples made in the [python-telegram-bot repository](https://githu
 NOTE: if you stop the bot it will foget all the pokemon to scan, you should set it again
 
 # ISSUES AND PULL REQUESTS ARE WELCOME
+
+commands are ar [commands](http://www.github.com/eugenio412/pogombot/wiki/commands)
