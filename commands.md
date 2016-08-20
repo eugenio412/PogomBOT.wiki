@@ -11,4 +11,6 @@
 | /rem <#pokedexID1> <#pokedexID2> ...                  | Remove multiple pokemon with pokedexID.                                      |
 | /list                                                 | List all currently observed pokemon.                                         |
 | /save                                                 | Prints /add with IDs to be able to set last state at restart. (only pokemon) |
-| /lang <#language>                                     | Sets pokemon names language.                                                 |
+| /lang <#language>                                     | Sets pokemon names language.                                                 
+|/save                                                  | saves current configuration to server
+|/load                                                  | loads configuration
