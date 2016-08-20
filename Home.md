@@ -3,7 +3,7 @@
 2. Install the dependencies `sudo pip3 install -r requirements.txt -U`
 3. Move the bot file (pogobot.py and config-bot.json) to your pogom folder (MUST BE IN THE SAME FOLDER AS pogom.db)
 4. Go to telegram and talk to the @BotFather
-5. Create a new bot and COPY THE TOKEN INSIDE the file config-bot.json in the place of TOKEN
+5. Create a new bot and COPY THE TOKEN INSIDE the file `config-bot.json` in the place of **TOKEN**
 6. run `python3.4 pogobot.py`
 7. Go to telegram and write /start to !!YOUR!! bot (not the same of the picture please)
 8. to be notified of a certain pokemon write to it `/add 1` changing the pokemon number as you want
