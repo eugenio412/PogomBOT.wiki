@@ -4,7 +4,7 @@
 
 I know, write some command on the phone is not the best, the command list is on our [command wiki](https://github.com/eugenio412/PogomBOT/wiki/commands), you can add the command list using this format:
 
-`help - help
+> help - help
 add - add a pokemon
 addbyrarity -  add with rarity
 clear - clear all the pokemon
@@ -12,7 +12,7 @@ rem - remove a pokemon
 list - list all the scanned pokemon
 save - saves the configuration
 load - load a saved configuration
-lang - Sets pokemon names language.`
+lang - Sets pokemon names language.> 
 
  copy that and paste it to the @botfather after stat you writed to him `/setcommands`
 
