@@ -4,7 +4,7 @@
 
 I know, write some command on the phone is not the best, the command list is on our [command wiki](https://github.com/eugenio412/PogomBOT/wiki/commands), you can add the command list using this format:
 
-[code](http://pastebin.com/UyZSh72L)
+[<<<code>>>](http://pastebin.com/UyZSh72L)
 
 copy that and paste it to the @botfather after stat you writed to him `/setcommands`
 
@@ -28,7 +28,7 @@ wrong:
 That's usually because the **pogomBOT files** were not moved **to the pogom folder** or because the database had a different user than the pogobot script, example:
 output of `ls -lah`:
 
-[code](http://pastebin.com/KwM9dLMy)
+[<<<code>>>](http://pastebin.com/KwM9dLMy)
 
 In this case the pogom.db is root (means that you usuallu run `sudo runserver.py` while the pogobot.py is run without the sudo, the best is not to run anything with sudo, it usually messes things up)
 
