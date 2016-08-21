@@ -31,7 +31,7 @@ output of `ls -lah`:
 
 [OUTPUT](http://pastebin.com/KwM9dLMy)
 
-In this case the pogom.db is root (means that you usuallu run `sudo runserver.py` while the pogobot.py is run without the sudo, the best is not to run anything with sudo, it usually messes things up)
+In this case the pogom.db is owned root (means that you usuallu run `sudo runserver.py` while the `pogobot.py` is run without the sudo, the best is not to run anything with sudo, it usually messes things up)
 
 Solution:
 
