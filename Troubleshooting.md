@@ -1,6 +1,6 @@
 ## Here we post some of the more common asked questions regards problems with the bot:
 
-### Can't see the commands list of the bot while writing:
+### 1. Can't see the commands list of the bot while writing:
 
 I know, write some command on the phone is not the best, the command list is on our [command wiki](https://github.com/eugenio412/PogomBOT/wiki/commands), you can add the command list using this format:
 
@@ -8,7 +8,7 @@ I know, write some command on the phone is not the best, the command list is on 
 
 copy that and paste it to the @botfather after stat you writed to him `/setcommands`
 
-### Token Invalid Syntax
+### 2. Token Invalid Syntax
 
 That's usually because the token inside the config-bot.json file is not added inside the quotation marks, example:
 
@@ -24,7 +24,7 @@ wrong:
 	`"DEFAULT_LANG": "en"`
 `}`
 
-### sqlite3.OperationalError: unable to open database file
+### 3. sqlite3.OperationalError: unable to open database file
 
 That's usually because the **pogomBOT files** were not moved **to the pogom folder** or because the database had a different user than the pogobot script, example:
 output of `ls -lah`:
