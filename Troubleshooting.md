@@ -12,7 +12,7 @@ rem - remove a pokemon
 list - list all the scanned pokemon
 save - saves the configuration
 load - load a saved configuration
-lang - Sets pokemon names language.> 
+lang - Sets pokemon names language.
 
  copy that and paste it to the @botfather after stat you writed to him `/setcommands`
 
