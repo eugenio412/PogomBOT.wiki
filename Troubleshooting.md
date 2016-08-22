@@ -38,6 +38,15 @@ In this case the pogom.db is owned root (means that you usuallu run `sudo runser
 1. `chown user:user pogom.db* config.json` and run `runservery.py` without root (better solution!)
 1. run pogobot.py with sudo
 
+### ImportError: No module named 'telegram'
+
+Traceback (most recent call last):
+File "pogobot.py", line 19, in 
+from telegram.ext import Updater, CommandHandler, Job
+ImportError: No module named 'telegram'
+
+That happens when you either run the requirements only with pip instead of pip3 or you forgot to install the requirements
+
 # Something else?
 If it's a bug please open an Issue
 If you want to contact the creators write to our telegram group: http://telegram.me/pogomBOTgroup
