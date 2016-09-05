@@ -5,7 +5,7 @@
 1. move the userdata `mv ../pogom/userdata/ userdata`
 1. create the config file: `mv config-bot.json.example config-bot.json`
 1. edit the config file: `nano config-bot.json` (or the text editor that you prefer)
-1. put your bot token in TELEGRAM_TOKEN and your path in POGOM_PATH (should be `../pogom` if you followed this guide step bu step)
+1. put your bot token in TELEGRAM_TOKEN and your path in POGOM_PATH (should be `../pogom` if you followed this guide step by step)
 1. save it with ctrl + o (or save with your text editor)
 1. run the bot `python3.4 pogobot.py`
 1. ENJOY
