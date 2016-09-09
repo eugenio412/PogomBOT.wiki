@@ -10,7 +10,7 @@
 1. Copy `config-bot.json.example` to `config-bot.json` with 
 `mv config-bot.json.example config-bot.json`
 1. Create a new bot and COPY THE TOKEN INSIDE the file `config-bot.json` in the place of **TOKEN**
-1. Set path to pogom inside `config-bot.json`. If the PogoBOT folder is net to pogom folder the path should be `../pogom`
+1. Set path to pogom inside `config-bot.json`. If the PogoBOT folder is next to pogom folder the path should be `../pogom`, IF YOU ARE USING pokemongo-Map you should write `../PokemonGo-Map` inside the brackets.
 1. run `python3.4 pogobot.py`
 1. Go to telegram and write /start to !!YOUR!! bot (not the same of the picture please)
 1. to be notified of a certain pokemon write to it `/add 1` changing the pokemon number as you want
