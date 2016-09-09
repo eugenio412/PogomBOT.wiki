@@ -15,6 +15,8 @@
 1. Go to telegram and write /start to !!YOUR!! bot (not the same of the picture please)
 1. to be notified of a certain pokemon write to it `/add 1` changing the pokemon number as you want
 1. to be notified by pokemon RARITY write `/addbyrarity 5` changing the number from 5 (ultrarare) to 1 common
+1. save your scanner pokemons before shutting down the bot with /save, than you can restore your notifications with /load at the next start up
+
 
 If you want to dig deeper in the script go and first check the [telegram bot api](https://core.telegram.org/bots/api)
 or check the examples made in the [python-telegram-bot repository](https://github.com/python-telegram-bot/python-telegram-bot/tree/master/examples) and their [wiki](https://github.com/python-telegram-bot/python-telegram-bot/wiki)
