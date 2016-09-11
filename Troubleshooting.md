@@ -31,12 +31,15 @@ output of `ls -lah`:
 
 [OUTPUT](http://pastebin.com/KwM9dLMy)
 
-In this case the pogom.db is owned root (means that you usuallu run `sudo runserver.py` while the `pogobot.py` is run without the sudo, the best is not to run anything with sudo, it usually messes things up)
+usually that happens for two reasons:
+* because you are using a different user for the database and bot, like root for pogom and 
+ user for the bot
+**Solution:**
 
-**Solutions:**
-
-1. `chown user:user pogom.db* config.json` and run `runservery.py` without root (better solution!)
+1. `chown user:user pogom.db* config.json` and run `runserver.py` without root (better solution!)
 1. run pogobot.py with sudo
+
+* because you are not using an absolute path for the pogom folder, for Ubuntu usually is something like `/home/user/Download/pogom`
 
 ### 4. ImportError: No module named 'telegram'
 
