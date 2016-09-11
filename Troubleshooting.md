@@ -35,7 +35,13 @@ usually that happens for two reasons:
 1. `chown user:user pogom.db* config.json` and run `runserver.py` without root (better solution!)
 1. run pogobot.py without sudo
 
-* because you are not using an absolute path for the pogom folder, for Ubuntu usually is something like `/home/user/Download/pogom`
+* because you are not using an absolute path for the pogom folder
+
+**Solution**
+
+For Ubuntu usually is something like `/home/user/Download/pogom` 
+
+For Windows something like `D:\\users\something`
 
 ### 4. ImportError: No module named 'telegram'
 
