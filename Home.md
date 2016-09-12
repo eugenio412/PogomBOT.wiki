@@ -5,7 +5,7 @@
 ## Installation:
 1. Clone the repository `https://github.com/eugenio412/PogomBOT.git`
 1. Install the dependencies `sudo pip3 install -r requirements.txt -U`
-1. Go to telegram and talk to the @BotFather
+1. Go to telegram and talk to the [@BotFather](http://telegram.me/botfather)
 1. Copy `config-bot.json.example` to `config-bot.json` with 
 `mv config-bot.json.example config-bot.json`
 1. **check the config-bot.json wiki for the config configuration [[here|config-bot.json setup]]**
