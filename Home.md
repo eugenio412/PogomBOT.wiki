@@ -9,25 +9,17 @@
 1. Copy `config-bot.json.example` to `config-bot.json` with 
 `mv config-bot.json.example config-bot.json`
 1. Create a new bot and COPY THE TOKEN INSIDE the file `config-bot.json` in the place of **TOKEN**
-
 1. for SCANNER_NAME there are 4 options:
-
 * pogom
 * pokemongo-map if you are using the standard version
 * pokemongo-map-iv for the MangoScango fork, that allows you to have Iv and moves in the notification
-
 1. for DB_TYPE there are two options:
 * mysql 
 * sqlite (most common one)
-
 1. DB_CONNECT:
-
 * in case of SQLite you should place the pogom folder parh, it should be something like `/home/user/pogom` or `/home/user/PokemonGo-Map`
-
 * in case of MYsql should have the following syntax: `"DB_CONNECT": "mysql://root:mysqlpassword@localhost:3306/databasename",`
-
 * SEND_MAP_ONLY: can be `true` or `false`, it determines if the bot send only the location or also a message with pokemon name for fast notification reading
-
 1. run `python3.4 pogobot.py`
 1. Go to telegram and write /start to !!YOUR!! bot (not the same of the picture please)
 1. to be notified of a certain pokemon write to it `/add 1` changing the pokemon number as you want
