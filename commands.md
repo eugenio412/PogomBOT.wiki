@@ -12,4 +12,11 @@
 | /list                                                 | List all currently observed pokemon.                                         |
 | /save                                                  | saves current configuration to server
 | /load                                                  | loads configuration
-| /lang <#language>                                     | Sets pokemon names language.                                                 
+| /lang <#language>                                     | Sets pokemon names language.          
+| /lang <#language>                                     | Sets pokemon names language.
+#NEW
+| Command                                               | Description                                                                  |
+|:----------------------------------------------------- |:---------------------------------------------------------------------------- |
+| Send <location>                                       |Search a location 
+| /radius <m>                                           |Search radius in m 
+| /remloc                                                 |Clear location data                                       
