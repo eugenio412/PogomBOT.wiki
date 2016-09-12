@@ -8,7 +8,7 @@
 1. Go to telegram and talk to the @BotFather
 1. Copy `config-bot.json.example` to `config-bot.json` with 
 `mv config-bot.json.example config-bot.json`
-1. check the config.ini wiki for the config configuration [[here|config.ini-setup]]
+1. **check the config.ini wiki for the config configuration [[here|config.ini-setup]]**
 1. run `python3.4 pogobot.py`
 1. Go to telegram and write /start to !!YOUR!! bot (not the same of the picture please)
 1. to be notified of a certain pokemon write to it `/add 1` changing the pokemon number as you want
