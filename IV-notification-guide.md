@@ -1,4 +1,4 @@
-In out new IVandMoves we added the IV support to scan. This is possible ONLY using a fork of PokemonGo-Map that you can find [here](https://github.com/MangoScango/PokemonGo-Map).
+This is possible ONLY using a fork of PokemonGo-Map that you can find [here](https://github.com/MangoScango/PokemonGo-Map).
 
 Be carefull It's not easy to set PokemonGo-Map as for pogom.
 
