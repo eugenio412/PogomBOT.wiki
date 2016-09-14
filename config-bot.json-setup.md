@@ -33,7 +33,7 @@ It can be
 
 # SEND_MAP_ONLY:
 
-can be `true` or `false`, it determines if the bot send only the location or also a message with pokemon name for fast notification reading
+can be `true` or `false`, it determines if the bot sends only the location or also a message with pokemon name for fast notification reading
 
 # POKEMON_MINIMUM_IV
 
