@@ -1,7 +1,3 @@
-###Migration from previous versions
-[[update guide|update guide]]
-
-
 ## Installation:
 1. Clone the repository `https://github.com/eugenio412/PogomBOT.git`
 1. Install the dependencies `sudo pip3 install -r requirements.txt -U`
