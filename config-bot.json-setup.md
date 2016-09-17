@@ -7,7 +7,7 @@ Write to the @botfather on telegram, create a new bot and COPY THE TOKEN in the 
 there are 4 options:
 * pogom
 * pokemongo-map if you are using the standard version
-* pokemongo-map-iv for the **develop branch**, that allows you to have Iv and moves in the notification
+* pokemongo-map-iv for [Mangoscango Ivs-and-Moves branch](https://github.com/MangoScango/PokemonGo-Map/tree/IVs-and-Moves), that allows you to have Iv and moves in the notification
 
 
 # DB_TYPE 
