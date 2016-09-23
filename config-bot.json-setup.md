@@ -37,12 +37,40 @@ can be `true` or `false`, it determines if the bot sends only the location or al
 
 # POKEMON_MINIMUM_IV
 
-**PokemonGO-Map develop branch ONLY**
+**PokemonGO-Map master branch ONLY**
 
-It sets a minimum IV in order to stop low IV pokemons notifications, if you don't want a minimum IV set 0. It applies to every pokemon. If you are not using the **develop** branch of pokemonGo-map you should set it at 0 too.
+It sets a minimum IV in order to stop low IV pokemons notifications, if you don't want a minimum IV set 0. It applies to every pokemon.
 
 # SEND_POKEMON_WITHOUT_IV
 
+It is recommended to disable a lot of pokemons from the encounter blacklist in order to mitigate ban chanches, the blacklisted encounter pokemons are triggering a notification if this value is set to **true**
+
+# POKEMON_MIN_IV_FILTER_LIST
+
 **PokemonGO-Map develop branch ONLY**
 
-It is recommended to disable a lot of pokemons from the encounter blacklist in order to mitigate ban chanches, the blacklisted encounter pokemons are triggering a notification if this value is set to **true**
+If IVs are available you're able with this list to specify the minimum pokemon IV to get a notification for.
+The list can be empty or filled with one or more pokemonids.
+
+For example if you want to get notified of all snorlax(143) but only for evee(133) with at least 80.1% IV and for aerodactyl(142) with at least 40% IV.
+
+the configuration should look like one of the following:
+
+- Short Version:
+```
+	"SEND_POKEMON_WITHOUT_IV": true,
+	"POKEMON_MIN_IV_FILTER_LIST": {
+		"133": 80.1,
+		"142": 40
+	}
+```
+
+- Long Version:
+```
+	"SEND_POKEMON_WITHOUT_IV": true,
+	"POKEMON_MIN_IV_FILTER_LIST": {
+		"133": 80.1,
+		"142": 40,
+		"143": 0
+	}
+```
