@@ -53,7 +53,7 @@ usually that happens for two reasons:
 
 For Ubuntu usually is something like `/home/user/Download/pogom` 
 
-For Windows something like `D:\\users\something`
+For Windows something like `D:\\users\\something`
 
 ### 4. ImportError: No module named 'telegram'
 
