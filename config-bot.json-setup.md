@@ -35,12 +35,6 @@ It can be
 
 can be `true` or `false`, it determines if the bot sends only the location or also a message with pokemon name for fast notification reading
 
-# POKEMON_MINIMUM_IV
-
-**PokemonGO-Map master branch ONLY**
-
-It sets a minimum IV in order to stop low IV pokemons notifications, if you don't want a minimum IV set 0. It applies to every pokemon.
-
 # SEND_POKEMON_WITHOUT_IV
 
 It is recommended to disable a lot of pokemons from the encounter blacklist in order to mitigate ban chanches, the blacklisted encounter pokemons are triggering a notification if this value is set to **true**
