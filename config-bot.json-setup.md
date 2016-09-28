@@ -1,3 +1,26 @@
+# LIST_OF_ADMINS
+
+**develop branch ONLY**
+
+Configures the admins which are able to whitelist users. (and use this bot)  
+If it's disabled all users will be able to use the bot.  
+Using the UserName of the user. (patient it's case sensitive)  
+
+- disabled
+```
+	"LIST_OF_ADMINS": [],
+```
+
+- enabled one admin
+```
+	"LIST_OF_ADMINS": ["UserName"],
+```
+
+- enabled multiple admins
+```
+	"LIST_OF_ADMINS": ["UserName", "UserName1"],
+```
+
 # TELEGRAM_TOKEN 
 
 Write to the @botfather on telegram, create a new bot and COPY THE TOKEN in the place of **TOKEN**
