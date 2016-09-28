@@ -18,4 +18,6 @@
 |:----------------------------------------------------- |:---------------------------------------------------------------------------- |
 | Send <location>                                       |Search a location 
 | /radius <m>                                           |Search radius in m 
-| /remloc                                                 |Clear location data                                       
+| /remloc                                                 |Clear location data       
+| /wladd                                                 |Adds user to whitelist(admin only)       
+| /wlrem                                                 |Removes user from whitelist(admin only)                                       
