@@ -51,7 +51,12 @@ It can be
 * en
 * de
 * fr
+* ja
+* pt_br
+* ru
 * zh_cn
+* zh_hk
+* zh_tw
 
 
 # SEND_MAP_ONLY:
