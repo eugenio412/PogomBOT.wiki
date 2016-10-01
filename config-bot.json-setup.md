@@ -29,7 +29,7 @@ Write to the @botfather on telegram, create a new bot and COPY THE TOKEN in the 
 #  SCANNER_NAME 
 there are 4 options:
 * pogom
-* pogom-iv [Falau IVS branch](https://github.com/falau/pogom/tree/IVS) **Version 1.1.2**
+* pogom-iv [Falau IVS branch](https://github.com/falau/pogom/tree/IVS) **pogomBOT 1.1.2**
 * pokemongo-map if you are using the standard version
 * pokemongo-map-iv for [Mangoscango Ivs-and-Moves branch](https://github.com/MangoScango/PokemonGo-Map/tree/IVs-and-Moves), that allows you to have Iv and moves in the notification
 
