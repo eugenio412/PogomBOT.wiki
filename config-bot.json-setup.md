@@ -48,7 +48,8 @@ there are three options:
 
 * in case of MySQL should have the following syntax: `"DB_CONNECT": "mysql://root:mysqlpassword@localhost:3306/databasename",`
 
-* in case of Webhook you should set the port to listen, it should be something like: `"DB_CONNECT": "6000",`
+* in case of Webhook you should set the port to listen on, it should be something like: `"DB_CONNECT": "6000",`
+Don't forget to add the webhook to pokemongo-map config file!
 
 #DEFAULT_LANG
 
