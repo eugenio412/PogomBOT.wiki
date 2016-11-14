@@ -34,17 +34,21 @@ there are 4 options:
 * pokemongo-map-iv for [Mangoscango Ivs-and-Moves branch](https://github.com/MangoScango/PokemonGo-Map/tree/IVs-and-Moves), that allows you to have Iv and moves in the notification
 
 
-# DB_TYPE 
-there are two options:
-* mysql 
+# DB_TYPE
+
+there are three options:
 * sqlite (most common one)
+* mysql
+* webhook
 
 
 # DB_CONNECT:
 
-* in case of SQLite you should place the pogom folder parh, it should be something like `/home/user/pogom` or `/home/user/PokemonGo-Map`
+* in case of SQLite you should place the pogom folder path, it should be something like `/home/user/pogom` or `/home/user/PokemonGo-Map`
 
-* in case of MYsql should have the following syntax: `"DB_CONNECT": "mysql://root:mysqlpassword@localhost:3306/databasename",`
+* in case of MySQL should have the following syntax: `"DB_CONNECT": "mysql://root:mysqlpassword@localhost:3306/databasename",`
+
+* in case of Webhook you should set the port to listen, it should be something like: `"DB_CONNECT": "6000",`
 
 #DEFAULT_LANG
 
